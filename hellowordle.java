@@ -1,5 +1,5 @@
 class Test {
 	public static void main() {
-		System.out.println("Hello wordle");
+		System.out.println("Goodbye wordle");
 	}
 }
