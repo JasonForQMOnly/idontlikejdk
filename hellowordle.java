@@ -1,5 +1,8 @@
 class Test {
 	public static void main() {
-		System.out.println("Hello wordle");
+		same();
+	}
+	public static void same() {
+		System.out.println("Hello wordless");
 	}
 }
